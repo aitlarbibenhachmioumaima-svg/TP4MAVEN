@@ -1,3 +1,17 @@
+# Stratégie SINGLE_TABLE:
+<img width="780" height="568" alt="Capture d&#39;écran 2026-02-24 013719" src="https://github.com/user-attachments/assets/6768d2e9-5eda-4603-ad2e-5d11013000c3" />
+
+# Stratégie JOINED:
+<br></br>
+<img width="817" height="607" alt="Capture d&#39;écran 2026-02-24 011700" src="https://github.com/user-attachments/assets/a44b79ec-53fa-4e55-a6e8-6c1c1e986bf9" />
+<br></br>
+#  Stratégie TABLE_PER_CLASS:
+<br></br>
+<img width="812" height="609" alt="Capture d&#39;écran 2026-02-24 012903" src="https://github.com/user-attachments/assets/d07974b4-0dbd-4f54-bf30-9ffd7cc21250" />
+
+
+
+
 # Exécution de  la classe App :
 <br></br>
 <img width="1740" height="929" alt="Capture d&#39;écran 2026-02-23 211134" src="https://github.com/user-attachments/assets/066a6cf9-766b-44a4-a35d-faf578c74963" />
